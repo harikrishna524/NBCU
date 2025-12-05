@@ -1,2 +1,9 @@
-# NBCU
-NBCUniversal owns and operates a valuable portfolio of news and entertainment television networks,  a premier motion picture company, significant television production operations, a leading television   stations  group, world-renowned theme parks, and a suite of leading Internet-based businesses. NBCUniversal is a subsidiary  of Comcast Corporation
+# NBCU News Demo
+
+Simple news feed component demonstrating Axios usage and a small jQuery menu enhancement.
+
+**Tech:** React, Axios, Bootstrap, jQuery
+
+**Run**
+1. npm install
+2. npm start
